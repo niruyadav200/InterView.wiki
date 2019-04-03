@@ -4,11 +4,28 @@
 
 **State**: State is managed from inside a component.
 
+setState() schedules an update to a component’s state object. When state changes, the component responds by re-rendering.
+
 **State**: is used to change the component, well, state from within. Changes to state also trigger an UI update.
 
 {**props.children**}:-what ever between opening and closing tag our component.
 ReatHooks:- 
 Component: - it conation pieces of  code. Think code manageable, reuse our component
+
+**Refs:** Refs provide way to access DOM nodes or react elements created in render method.
+
+`class MyComponent extends React.Component {`
+  `constructor(props) {`
+    `super(props);`
+    `this.myRef = React.createRef();`
+  `}`
+  `render() {`
+    `return <div ref={this.myRef} />;`
+  `}`
+`} `
+
+**Accessing Refs**
+`const node = this.myRef.current;`
 
 React Router
 React-router-dom is required for web development. It wraps react-router and there for uses it as a dependency.

@@ -13,32 +13,32 @@ Component: - it conation pieces of  code. Think code manageable, reuse our compo
 React Router
 React-router-dom is required for web development. It wraps react-router and there for uses it as a dependency.
 
-This.props.history.push('cardInfo');
-this.props.match.params.id
-<li><Link to={{
-pathname: '/post',
-hash: '#submit',
-search: '?name=nira'
-}}>Post</Link></li>
+`This.props.history.push('cardInfo');`
+`this.props.match.params.id`
+`<li><Link to={{`
+`pathname: '/post',`
+`hash: '#submit',`
+`search: '?name=nira'`
+`}}>Post</Link></li>`
 
-<BrowserRouter>
-	<Route path="/" extact component="payeeuser"/>
-	<Route path="/" extact render={()=><h1>payeeuser</h1>}/>
-	{this.state.auth ? <Route path="/admin" component="admin"/>:null}
-	<Route path="/post/:id" component={post}></Route>
-	<Redirect from="admin" to="/"/>
-</BrowserRouter>
+`<BrowserRouter>`
+	`<Route path="/" extact component="payeeuser"/>`
+	`<Route path="/" extact render={()=><h1>payeeuser</h1>}/>`
+	`{this.state.auth ? <Route path="/admin" component="admin"/>:null}`
+	`<Route path="/post/:id" component={post}></Route>`
+	`<Redirect from="admin" to="/"/>`
+`</BrowserRouter>`
 
 Lazy Loading For React 16.6
-const Blogs = React.lazy(()=>
-import('./Blog/Blog')
-);
+`const Blogs = React.lazy(()=>`
+`import('./Blog/Blog')`
+`);`
 
-<Route path="/blog" render={()=> (
-<Suspense fallback={<div>lazy loading</div>}>
-<Blogs></Blogs>
-</Suspense>
-)}></Route>
+`<Route path="/blog" render={()=> (`
+`<Suspense fallback={<div>lazy loading</div>}>`
+`<Blogs></Blogs>`
+`</Suspense>`
+`)}></Route>`
 
 
 
@@ -47,51 +47,52 @@ From <https://www.udemy.com/react-the-complete-guide-incl-redux/learn/v4/t/lectu
 
 useState is used for react 16.8(for react hooks)
 
-
-
 From <https://www.udemy.com/react-the-complete-guide-incl-redux/learn/v4/t/lecture/8124208?start=1> 
 
 Real Dom : - ShouldComponentUpdate() ->  Render is called
 
 
-Redux:- 
-Store:- Stores entire application state
-Component: wants to manpulate app state.
+**Redux**:- 
+**Store**:- Stores entire application state
+**Component**: wants to manpulate app state.
 Dispatch
-Action: predefined information (possibly with pay load)
-Reducers:  Receive action and update state. (pure sync functions)Can be multiple . Combined reducers
+**Action**: predefined information (possibly with pay load)
+**Reducers**:  Receive action and update state. (pure sync functions)Can be multiple . Combined reducers
 (the store triggers all subscriptions when state update -  )
 (pass update state as props to component).
 
 getDerivedStateFromProp
 
-Class- based- stateful
+**Class- based- stateful**
 	• Access props via this pops
 	• Manage internal state
 	• Use life cycle method
 
-Functional - stateless 
+**Functional - stateless**
 	• Receive props as argument
 	• No internal state
 	• No life cycle methods
 
-React.PureComponent is similar to React.Component. The difference between them is that React.Component doesn’t implement shouldComponentUpdate(), but React.PureComponent implements it with a shallow prop and state comparison.
+**React.PureComponent** is similar to React.Component. The difference between them is that React.Component doesn’t implement shouldComponentUpdate(), but React.PureComponent implements it with a shallow prop and state comparison.
 
 From <https://reactjs.org/docs/react-api.html> 
 
-React Life Cycle:
-	• Mounting
+**React Life Cycle:**
+
+	• **Mounting**
 		a. Constructor()
 		b. Static getDerivedStateFromProp
 		c. Render()
 		d. componentDidMount()
-	• Update:
-		a. Stativ getDerivedStateFromProps()
+
+	• **Update**:
+		a. Static getDerivedStateFromProps()
 		b. ShouldComponentUpdate()
 		c. Render()
 		d. getSnapshotBeforeUpdate()
 		e. componentDidUpdate()
-	• Unmounting:
+
+	• **Unmounting**:
 		a. componentWillUnmount()
 
 Errorhandling:

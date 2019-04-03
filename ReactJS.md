@@ -1,4 +1,12 @@
-React: - is a java script library for building user interface.
+**React**: - is a java script library for building user interface.
+
+**props**allow you to pass data from a parent (wrapping) component to a child (embedded) component.
+
+**State**: State is managed from inside a component.
+
+**State**: is used to change the component, well, state from within. Changes to state also trigger an UI update.
+
+{**props.children**}:-what ever between opening and closing tag our component.
 ReatHooks:- 
 Component: - it conation pieces of  code. Think code manageable, reuse our component
 
@@ -32,15 +40,14 @@ import('./Blog/Blog')
 </Suspense>
 )}></Route>
 
-props  allow you to pass data from a parent (wrapping) component to a child (embedded) component.
+
 
 From <https://www.udemy.com/react-the-complete-guide-incl-redux/learn/v4/t/lecture/8124208?start=1> 
 
-{props.children}:-what ever between opening and closing tag our component.
+
 useState is used for react 16.8(for react hooks)
 
-State: State is managed from inside a component.
-state is used to change the component, well, state from within. Changes to state also trigger an UI update.
+
 
 From <https://www.udemy.com/react-the-complete-guide-incl-redux/learn/v4/t/lecture/8124208?start=1> 
 

@@ -220,3 +220,21 @@ From <https://medium.com/@florenceliang/javascript-event-delegation-and-event-ta
 
 Call By Value :- when an argument is pass by value, the data item is copied to the function.
 Call by reference :- when an argument is pass by reference, the address of a data item is passes to the function.
+
+**Object.freeze()** : method freezes an object. A frozen object can no longer be changed; freezing an object prevents new properties from being added to it, existing properties from being removed, prevents changing the enumerability, configurability, or writability of existing properties, and prevents the values of existing properties from being changed. 
+
+`const object1 = {`
+  `property1: 42`
+`};`
+
+`const object2 = Object.freeze(object1);`
+
+`object2.property1 = 33;`
+`// Throws an error in strict mode`
+
+`console.log(object2.property1);`
+`// expected output: 42`
+
+**Cross-Origin Resource Sharing (CORS)**:
+
+XMLHttpRequest and the Fetch API follow the same-origin policy.

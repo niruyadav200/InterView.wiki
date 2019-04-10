@@ -244,3 +244,5 @@ Call by reference :- when an argument is pass by reference, the address of a dat
 **Cross-Origin Resource Sharing (CORS)**:
 
 XMLHttpRequest and the Fetch API follow the same-origin policy.
+
+**instanceof** allows to check if the object created by given constructor.

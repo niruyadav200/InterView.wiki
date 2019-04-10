@@ -110,18 +110,24 @@ Call back
 
 When ever we setup a function to be called at a later time
 
-Destructuring: Destructuring is a convenient way of extracting multiple values from data stored in objects and arrays.
+**Destructuring**: Destructuring is a convenient way of extracting multiple values from data stored in objects and arrays.
 
-Pseudo class: Is a key word added to a selector that specifies a special state of the selected element. For example :hover can be used to change a button color when the user hover over it.
+**Pseudo class**: Is a key word added to a selector that specifies a special state of the selected element. For example :hover can be used to change a button color when the user hover over it.
 
-Event propagation: 
+**Event propagation:**
 1. Capturing phase: The event goes down to element.
 2. Target phase: The event reached the target element.
 3. bubbling phase: The event bubbling up from the element.
 4. Event.Stoppropagation: Prevent further propagation of the current event in capturing and bubbling phase.
 5. Event. PreventDefault: To stop default action of an element.
-6.cancelbubble
+6. cancelBubble(): method prevents the event-flow from bubbling up to parent elements.
+7. stopImmediatePropagation(): method prevents other listeners of the same event from being called.
+**Tip:** To prevent both bubbling up to parent elements and capturing down to child elements, use the stopPropagation() method instead.
 
+`function func1(event) {`
+  `alert("DIV 1");`
+  `event.cancelBubble = true;`
+`}`
 Proxy: Proxy object is used to define custom behavior for fundamental operation (eg property lookup, assignment, enumeration, function invocation)
 P = new Proxy(target, handler);
 

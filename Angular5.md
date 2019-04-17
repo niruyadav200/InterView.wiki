@@ -497,3 +497,18 @@ Pipe:
 PipeTransform( value ) { }
 
 Entry component:
+
+**Observables** are not executed until a consumer subscribes. The subscribe() executes the defined behavior once, and it can be called again. Each subscription has its own computation.
+
+Observable subscriptions are cancellable. Unsubscribing removes the listener from receiving further values, and notifies the subscriber function to cancel work.
+
+**Promises** execute immediately, and just once. The computation of the result is initiated when the promise is created. 
+
+Promises are not cancellable.
+
+**Observables in Angular**
+
+The EventEmitter class extends Observable.
+The HTTP module uses observables to handle AJAX requests and responses.
+The Router and Forms modules use observables to listen for and respond to user-input events.
+

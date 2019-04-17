@@ -509,6 +509,9 @@ Promises are not cancellable.
 **Observables in Angular**
 
 The EventEmitter class extends Observable.
+
 The HTTP module uses observables to handle AJAX requests and responses.
+
 The Router and Forms modules use observables to listen for and respond to user-input events.
+
 

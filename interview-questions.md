@@ -244,4 +244,4 @@ aa();
 
 13,difference between json and javascript object? 
 
-
+![](https://github.com/niruyadav200/angular/blob/master/IMG_20190218_164029.jpg)

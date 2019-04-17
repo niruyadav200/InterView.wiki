@@ -1,0 +1,241 @@
+
+1.What is ‘this’. What is the output if we print ‘this’.1.Css style proirity  - inline,class, id?
+2.what is meta viewport in html and why we are using?
+3.what ajax?
+4.what are the response will get in ajax from server?
+5.what is <!doctype> ? is that mandatory to give it in the top of the document?
+6.what is json?
+7.what is scope?
+8.call and apply()?
+9.default base object?
+10.what are the new api's available in HTML5?
+11.box model in css?
+12.typof JSON data?
+13.while giving multiple events to a single element what will happen?
+14.what is advantage of Angular JS over Jquery?
+15.different b/w javascript object and json object?
+16.what is the protocol used to make ajax request?
+17.what are the ajax states?
+18.css browser compatibility for boxmodel?
+19.what is the object used for making ajax request?
+20.inline and block level elements?
+21.diff b/w paragraph and div?
+22.how to acheive inheritance?
+23.primitive data types?
+
+24.function myfunc()
+    {
+
+       return "hello";
+
+    }
+
+   console.log(myfunc().length);
+
+and 
+
+function myfunc(a,b)
+    {
+
+       return a+b;
+
+    }
+
+   console.log(myfunc(5,5).length)
+
+25.have you received "Null" any where while working in javascript. Explain any one of the scenario?
+26.how to find length of object?
+27.what are the tools you will use to validate these files? (.html,.css,.js)
+28.var x=10;
+   function()
+	{
+		alert(x);
+		x=20;
+		alert(x);
+	}
+29.var x=10; 
+var y;
+
+alert(x);
+
+alert(y);
+
+alert(z);
+30.what are the new elements added in HTML5?
+31.how many ways add event to an element?
+32.how many ways to create object?
+33.prototype?
+34.operator available in js?
+
+2.	What is event bubbling and capturing?
+3.	How to add events to the element?
+4.	How to improve performance of application?
+5.	What is event delegation?
+6.	What is variable hoisting?
+7.	How can we get tag name when event bubbles?
+8.	How to print all the data of object?
+9.	Difference between == and ===.
+10.	Output of null == undefined and null === undefined.
+11.	Type of null and undefined.
+12.	Different way to declare function.
+13.	Different way to create object.
+14.	Different way to access keys of object.
+15.	How to know if particular key is exist in the object or not?
+16.	Explain the features of OOPS in JavaScript.
+17.	How can we implement inheritance in JavaScript?
+18.	How can we implement abstraction in JavaScript?
+19.	What is prototype?
+20.	Write a code to get unique numbers from the given array without using loop. [1, 1, 2, 3, 4, 4, 4, 5]
+
+function onlyUnique(value, index, self) { 
+    return self.indexOf(value) === index;
+}
+
+// usage example:
+var a = ['a', 1, 'a', 2, '1'];
+var unique = a.filter( onlyUnique ); // returns ['a', 1, 2, '1']
+
+21.	What is closure? Write a code to demonstrate it.
+22.	Explain few CSS3 properties.
+23.	Explain positions in CSS.
+24.	How to create pop up box with other elements inactive?
+25.	What are the states in Ajax?
+26.	What is type conversion?
+27.	Data types in JavaScript.
+28.	Type of Function and Array.
+29.	How to ensure that we don’t have logical error in the script?
+30.	What is HTML DOCTYPE?
+31.	How can we access the all the ‘li’ elements of ‘ul’ by using JavaScript?
+
+
+1. event elevation
+2. css positions
+3. difference between == and ===
+4. boolean values for null == undefined , null === undefined 
+5. json dot notations
+6. find a particular key in json object
+7. how to access json key name with space like (roll number as a key name) 
+8. how to access li elements in ul tag using javascript
+9. mvc pattern
+10.where we will write ajax call in mvc pattern
+11.anoynomous function
+12.data types in javascript
+13.type of null
+14.difference between null and undefined
+15.how we will improve performance in web applications
+16.where we will write our script and link tags in html page and in order to improve performance where these tags will write
+17.variable hoisting
+18.break points in media queries for responsive design
+19.how many ways to define our functions in javascript and what are they?
+
+
+
+1. what is jquery.min version used for? why should we use?
+2. what is isNaN()?
+3. what is type conversion?
+4. what is self invoking function?
+5. grid system in bootstrap?
+6. inheritance in javascript?
+7. what format we get the java response if we send ajax request.
+8. Json object notation.
+9. types of popup boxes.
+10. what is CDN? pros and cons?, what type od cdn's you have used?
+11. how the ajax request is sent? 
+12. jquery onload function ?
+13. what is jquery chaining?
+14. can we convert a number to string?
+15. roles and responsiblities in your last project?
+
+ 
+
+1. var x=10
+   var y
+   alert(x);
+   alert(y);
+   alert(z);
+
+2. In anchor tag what does href do?
+
+3. To stop the default action of above html what we should use in javascript?
+
+4. What is Event Capturing & Event bubbling?
+
+5. To stop the Event bubbling, what event need to use?
+
+6. Scenario:  Ui have id & under which few li tags are present.How to call all li tag in javascript?
+
+7. var x=10;
+   alert(x);
+   x=20;
+   alert(20);
+
+8. function(x,y){
+	return (x+y)
+   }
+  How this function works?
+
+9. alert(x);
+   alert('Hello World');
+   What will be the output?
+
+10. how to find the length of String, array?
+
+11. What is default object?
+
+12. What is Ajax? 
+
+13. What XMLHttpRequest do & the purpose of use?
+
+14. Ajax browser compatibility how to check?
+
+15. What is JSON & Why Notation is added in JSON?
+
+16. What is the difference between jacascript object & JSON object.
+
+17. To get the other object properties, What concept you should use?
+
+18. Types of function?
+
+19. Call & Apply method
+
+20. What is window?
+ 
+21. What is document in "document.getElementById" ?
+
+Java script interview questions.
+
+1.closure with example.
+
+2.how do you achieve inheritance using oojs
+
+3.hoisting
+
+4.var a=10;
+
+function aa(){
+Console.log(a);
+a=20;
+console.log(a);
+
+
+}
+
+aa();
+
+5.how do you create namespace in javascript.
+
+6.create namespace in javascript.
+
+7.ajax states.
+
+8.which type of date can we expect in ajax response?
+
+9.default object in browser?
+
+10.difference between call and apply
+
+11.difference between on and live in jquery?
+
+12.different ways of creating objects in javascript?
+
+13,difference between json and javascript object? 

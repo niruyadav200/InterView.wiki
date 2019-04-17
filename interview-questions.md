@@ -245,4 +245,3 @@ aa();
 13,difference between json and javascript object? 
 
 
-![](https://photos.google.com/share/AF1QipNsoGotxsaHpBxSHlNBKZ2FvF0VkHALjmf6Zpu6SwBfvmTdDYVbTcAiaxzTRCoVWg?key=ZVJEY21WVTlTdE83bkpJekItYzZ3aklLNHpidVZR)

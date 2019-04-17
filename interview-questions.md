@@ -1,8 +1,12 @@
 
 1.What is ‘this’. What is the output if we print ‘this’.1.Css style proirity  - inline,class, id?
+
 2.what is meta viewport in html and why we are using?
+
 3.what ajax?
+
 4.what are the response will get in ajax from server?
+
 5.what is <!doctype> ? is that mandatory to give it in the top of the document?
 6.what is json?
 7.what is scope?
@@ -23,44 +27,44 @@
 22.how to acheive inheritance?
 23.primitive data types?
 
-24.function myfunc()
-    {
+24.`function myfunc()`
+    `{`
 
-       return "hello";
+       `return "hello";`
 
-    }
+    `}`
 
-   console.log(myfunc().length);
+   `console.log(myfunc().length);`
 
 and 
 
-function myfunc(a,b)
-    {
+`function myfunc(a,b)`
+    `{`
 
-       return a+b;
+       `return a+b;`
 
-    }
+    `}`
 
-   console.log(myfunc(5,5).length)
+   `console.log(myfunc(5,5).length)`
 
 25.have you received "Null" any where while working in javascript. Explain any one of the scenario?
 26.how to find length of object?
 27.what are the tools you will use to validate these files? (.html,.css,.js)
-28.var x=10;
-   function()
-	{
-		alert(x);
-		x=20;
-		alert(x);
-	}
-29.var x=10; 
-var y;
+`28.var x=10;`
+   `function()`
+	`{`
+		`alert(x);`
+		`x=20;`
+		`alert(x);`
+	`}`
+`29.var x=10; `
+`var y;`
 
-alert(x);
+`alert(x);`
 
-alert(y);
+`alert(y);`
 
-alert(z);
+`alert(z);`
 30.what are the new elements added in HTML5?
 31.how many ways add event to an element?
 32.how many ways to create object?
@@ -87,13 +91,13 @@ alert(z);
 19.	What is prototype?
 20.	Write a code to get unique numbers from the given array without using loop. [1, 1, 2, 3, 4, 4, 4, 5]
 
-function onlyUnique(value, index, self) { 
-    return self.indexOf(value) === index;
-}
+`function onlyUnique(value, index, self) { `
+    `return self.indexOf(value) === index;`
+`}`
 
-// usage example:
-var a = ['a', 1, 'a', 2, '1'];
-var unique = a.filter( onlyUnique ); // returns ['a', 1, 2, '1']
+`// usage example:`
+`var a = ['a', 1, 'a', 2, '1'];`
+`var unique = a.filter( onlyUnique ); // returns ['a', 1, 2, '1']`
 
 21.	What is closure? Write a code to demonstrate it.
 22.	Explain few CSS3 properties.

@@ -274,3 +274,25 @@ he reason why it doesn’t work is that JavaScript code runs in a non-blocking w
 `})`
 
 `Callback Hell`
+
+It could quickly grow to use multiple callbacks and nesting them into each other won’t make your code easier to read, understand or maintain.
+
+Callbacks are okay for single asynchronous operations.
+
+but multiple call backs and nesting go with promise.
+
+**Promise**:
+When calling resolve(data), you resolve (= complete) the promise and return data to the function executed in the then block.
+
+You could also call reject(err) to throw an error. I’ll come back to error handling later.
+
+`const getUser = () => {`
+  `return new Promise(resolve => {`
+    `setTimeout(() => {`
+      `resolve({ name: 'Max' })`
+    `}, 2000)`
+  `})`
+`}`
+`getUser().then(user => {`
+  `console.log(user.name)`
+`}) `

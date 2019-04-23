@@ -246,3 +246,31 @@ Call by reference :- when an argument is pass by reference, the address of a dat
 XMLHttpRequest and the Fetch API follow the same-origin policy.
 
 **instanceof** allows to check if the object created by given constructor.
+
+**[Callback](https://www.academind.com/learn/javascript/callbacks-vs-promises-vs-rxjs-vs-async-awaits/)**
+
+
+
+he reason why it doesn’t work is that JavaScript code runs in a non-blocking way. That means, that it won’t wait for async code to execute and return a value - it will only execute line for line until it’s done. 
+
+`const getUser = () => {`
+  `setTimeout(() => {`
+    `return { name: 'Max' }`
+  `}, 2000)`
+`}`
+
+`const user = getUser() // This doesn't actually fetch the user`
+`console.log(user.name) // This won't work`
+
+
+`const getUser = cb => {`
+  `setTimeout(() => {`
+    `cb({ name: 'Max' })`
+  `}, 2000)`
+`}`
+
+`getUser(user => {`
+  `console.log(user.name) // Prints 'Max' after 2 seconds`
+`})`
+
+`Callback Hell`

@@ -1,3 +1,23 @@
+23/4/2019
+
+1.diff splice vs slice?
+
+splice the original array is affected.
+
+Slice the original array is not affected.
+`//splice`
+`var array=[1,2,3,4,5];`
+`console.log(array.splice(2));`
+
+`//slice`
+`var array2=[1,2,3,4,5]`
+`console.log(array2.slice(2));`
+
+
+`console.log("----after-----");`
+`console.log(array);`
+`console.log(array2);`
+
 
 1.What is ‘this’. What is the output if we print ‘this’.1.Css style proirity  - inline,class, id?
 

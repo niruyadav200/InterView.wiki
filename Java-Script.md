@@ -1,3 +1,8 @@
+Object.assign
+Slice
+Splice
+Map
+
 Gang of design pattern
 Secrect of java script ninja
 Foundation of webdesign by Thomas michaud

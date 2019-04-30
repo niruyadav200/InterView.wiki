@@ -126,9 +126,6 @@ context provides a way to pass data through the component tree with out having t
 
 `class App extends React.Component {`
   `render() {`
-    `// Use a Provider to pass the current theme to the tree below.`
-    `// Any component can read it, no matter how deep it is.`
-    `// In this example, we're passing "dark" as the current value.`
     `return (`
       `<ThemeContext.Provider value="dark">`
         `<Toolbar />`
@@ -136,9 +133,6 @@ context provides a way to pass data through the component tree with out having t
     `);`
   `}`
 `}`
-
-`// A component in the middle doesn't have to`
-`// pass the theme down explicitly anymore.`
 `function Toolbar(props) {`
   `return (`
     `<div>`
@@ -147,10 +141,7 @@ context provides a way to pass data through the component tree with out having t
   `);`
 `}`
 
-`class ThemedButton extends React.Component {`
-  `// Assign a contextType to read the current theme context.`
-  `// React will find the closest theme Provider above and use its value.`
-  `// In this example, the current theme is "dark".`
+`class ThemedButton extends React.Component {``
   `static contextType = ThemeContext;`
   `render() {`
     `return <Button theme={this.context} />;`

@@ -7,6 +7,13 @@
 4. How to object is readonly? `Object.freeze();`
 5. what are object methods?
 6. what are array methods?
+7. what is HOC? (High order component)
+8. what is ref?
+9. what is context?
+10. what is fragment?
+11. what is prop-types?
+
+
 
 16/03/19
 **Berkedia**

@@ -1,3 +1,32 @@
+**20/3/19**
+**E-PAM**
+1. what diff forech and map?
+2. what is event life cyle?
+3. deep copy vs shollow copy?
+  ` var newObj = JSON.parse(JSON.stringfy(obj))`
+4. How to object is readonly? `Object.freeze();`
+5. what are object methods?
+6. what are array methods?
+
+16/03/19
+**Berkedia**
+1. what do you know React JS?
+2. how to pass parent to child prop? (props: pass data from parent component).
+3. what is diff state vs props?
+4. what is promise ? how to execute promise?
+5. which component life cycle when props changed?
+6. what is component life cycle?
+7. what does the state?
+8. tell me about redux?
+9. what is store?
+10. what is action?
+11. how action trigger?
+12. what async and sync?
+13. what is call back function vs promise?
+
+
+
+
 23/4/2019
 
 1.diff splice vs slice?

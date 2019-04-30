@@ -147,6 +147,9 @@ context provides a way to pass data through the component tree with out having t
     `return <Button theme={this.context} />;`
   `}`
 `}`
+`<MyContext.Consumer>`
+  `{value => /* render something based on the context value */}`
+`</MyContext.Consumer>`
 
 
 ShadowDom: the shadow dom is browser technology designed primarily for scoping variable and css in web component.

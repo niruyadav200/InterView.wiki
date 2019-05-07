@@ -429,6 +429,11 @@ NgModelgroup- will create a sub group form contrloller to maintain nested struct
 
 Directives :
 Directives are insruction in the Dom.
+Components
+Structural directive ngIf, ngFor
+Attribute directives ngStyle
+
+
 HttpInterceptor:
 Intercepts Httprequest and handle them.
 Next.handle()

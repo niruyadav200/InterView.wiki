@@ -216,9 +216,13 @@ Style.bundle.js
 Vendor.bundle.js
 Inline.bundle.js
 
-Just-in-time(jit): This terms means that the compilation happens in time of the arrival of bundles to the browser.
+Just-in-time(jit): which complies your app in the browser at runtime.
 
-Ahead of time(aot): We want the templates to be pre-compiled into java script before bundle are created.
+This terms means that the compilation happens in time of the arrival of bundles to the browser.
+
+Ahead of time(aot): which complies your app at bulid time.
+
+ We want the templates to be pre-compiled into java script before bundle are created.
 
 Faster startup sind parsing and compilation does not happen in browse.
 

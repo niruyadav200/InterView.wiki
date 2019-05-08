@@ -523,4 +523,7 @@ The HTTP module uses observables to handle AJAX requests and responses.
 
 The Router and Forms modules use observables to listen for and respond to user-input events.
 
+Constructor vs ngOnInit()
+
+Constructor is default method of the class that is executed when class is instantied.
 

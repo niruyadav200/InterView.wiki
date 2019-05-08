@@ -7,8 +7,14 @@
 4. import and export?
 5. how to make ajax call to sync call?
   async: false
-6. 
+6. what is promise?
+ .catch()
+ .done( null, handleErrors );
+ // if `handleErrors(..)` caused its own exception, it would
+ // be thrown globally here
+ // Promise.all waits until all jobs are resolved
 
+7. 
 **20/3/19**
 **E-PAM**
 1. what diff forech and map?

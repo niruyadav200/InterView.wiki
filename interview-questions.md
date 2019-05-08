@@ -1,3 +1,14 @@
+**8/5/18**
+**verizon**
+1. what are Es6 features?
+   const, let , spread, rest, destructuring, arrow functions
+2. where do we use arrow function and purpose?
+3. promise.all([])?
+4. import and export?
+5. how to make ajax call to sync call?
+  async: false
+6. 
+
 **20/3/19**
 **E-PAM**
 1. what diff forech and map?

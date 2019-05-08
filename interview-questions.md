@@ -12,6 +12,9 @@
 9. what is context?
 10. what is fragment?
 11. what is prop-types?
+12. How merges array?
+  [1,2].concat([2,10])
+
 
 
 

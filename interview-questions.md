@@ -15,6 +15,13 @@
  // Promise.all waits until all jobs are resolved
 
 7. 
+
+Factset
+1.diff == and ===? and example.
+2. Window.alert,prompt, confirm loaction, document?
+
+
+ 
 **20/3/19**
 **E-PAM**
 1. what diff forech and map?

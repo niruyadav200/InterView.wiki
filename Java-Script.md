@@ -16,6 +16,9 @@ JIT just in time compiler.
 Bind : For given function, creates a bound function that has the same body as the original function. In the bound function, the this object reslove to the passed in object. The bound function has the specified initial parameters.
 
 Bind() return a new function that is hard-coded to call the orignal with this  context set as you specified.
+
+Call(): we need to pass it a context. We can do that call.
+
  
 [1,2,3].forEach(function(){},obj);
 This:

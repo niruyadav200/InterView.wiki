@@ -19,7 +19,7 @@
 Factset
 1.diff == and ===? and example.
 2. Window.alert,prompt, confirm loaction, document?
-
+3. Diff var vs let? Var function scope. Let and const is block scope.
 
  
 **20/3/19**

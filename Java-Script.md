@@ -24,6 +24,8 @@ Call(): we need to pass it a context. We can do that call.
 This:
 This is actually a binding that made when function is invoked. And what it reference is determined entirely by the call site where function called.
 
+The context is the object that call the function.
+
 If strict mode is in effect the global obect not eligible for defalut binding, so this is instead set to undifined.
 
 Reserved kywords are not allowed. In strict mode.

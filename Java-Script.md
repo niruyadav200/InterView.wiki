@@ -42,6 +42,8 @@ New binding
 
 Arrow function expression has shorter syntax than a function expression and does not have it own this , argument, super, or new.target.  and lexically binds it this value.
 
+Arrow function are best for call back or method like map, reduce, or for each.
+
 Function declaration: 
 Function declaration Load before any code Is executed .
 Function expression:

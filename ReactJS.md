@@ -157,3 +157,8 @@ ShadowDom: the shadow dom is browser technology designed primarily for scoping v
 VirtualDom: Virtual Dom is concept implemented by libraries in java script on top browser api.
 
 Pure
+
+Route rendering props:
+Components should be used when you have an existing components that you want render.
+
+Render: which takes inline finction, should only be used when you have to pass in scope variable to the component you want render.

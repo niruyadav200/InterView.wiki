@@ -115,8 +115,11 @@ When function is invoked using the new operator an object is created and returne
 Moving shared properties to the prototype.
 To save lot of memory to using prototype.
 Where propties don't change across instance
+
 Child.prototype = new parent();
 Child.prototype.constructor = child;
+
+You should consider adding the resuable properties and methods to prototype.
 
 Call back
 

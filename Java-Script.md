@@ -121,6 +121,8 @@ Child.prototype.constructor = child;
 
 You should consider adding the resuable properties and methods to prototype.
 
+When child modifies the prototype, the parent get changes.
+
 Call back
 
 When ever we setup a function to be called at a later time

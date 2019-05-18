@@ -1,5 +1,7 @@
 1.  How is React different from Angular?
+
      React - angular
+
    ARCHITECTURE -Only the View of MVC - Complete MVC
 
    RENDERING- Server-side rendering- Client-side rendering

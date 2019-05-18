@@ -15,6 +15,7 @@
    AUTHOR	Facebook	Google
 
 2. What is Props?
+
    Props is the shorthand for Properties in React. They are read-only components which must be kept pure i.e. immutable. They are always passed down from the parent to the child components throughout the application. A child component can never send a prop back to the parent component.
 
 3.Differentiate between states and props.?

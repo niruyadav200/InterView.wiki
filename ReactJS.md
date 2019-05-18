@@ -1,6 +1,6 @@
 **React**: - is a java script library for building user interface.
 
-**props**allow you to pass data from a parent (wrapping) component to a child (embedded) component.
+**props** allow you to pass data from a parent (wrapping) component to a child (embedded) component.
 
 **State**: State is managed from inside a component.
 
@@ -59,12 +59,11 @@ Lazy Loading For React 16.6
 
 
 
-From <https://www.udemy.com/react-the-complete-guide-incl-redux/learn/v4/t/lecture/8124208?start=1> 
 
 
 useState is used for react 16.8(for react hooks)
 
-From <https://www.udemy.com/react-the-complete-guide-incl-redux/learn/v4/t/lecture/8124208?start=1> 
+
 
 Real Dom : - ShouldComponentUpdate() ->  Render is called
 
@@ -151,6 +150,20 @@ context provides a way to pass data through the component tree with out having t
   `{value => /* render something based on the context value */}`
 `</MyContext.Consumer>`
 
+**Fragments**
+
+Fragment let you group list of children with out adding extra nodes to the DOM.
+
+`render() {`
+  `return (`
+    `<React.Fragment>`
+      `<ChildA />`
+      `<ChildB />`
+      `<ChildC />`
+    `</React.Fragment>`
+  `);`
+`}`
+
 
 ShadowDom: the shadow dom is browser technology designed primarily for scoping variable and css in web component.
 
@@ -162,3 +175,4 @@ Route rendering props:
 Components should be used when you have an existing components that you want render.
 
 Render: which takes inline finction, should only be used when you have to pass in scope variable to the component you want render.
+

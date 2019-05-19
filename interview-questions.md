@@ -6,6 +6,12 @@
 5. what are loaders (babel_loader, css_loader) and plugins(uglify) in webpack?
 6. what is babel?
 7. how to start react? (npm start).
+8. how to avoid security vulnerable?
+9. DOM-based cross-site scripting (XSS)?
+[Owasp](https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/DOM_based_XSS_Prevention_Cheat_Sheet.md)
+10. Open Web Application Security Project (OWASP)?
+11. How to Avoid Cross-site scripting Vulnerabilities?
+12. 
 
 //
 challenge

@@ -4,6 +4,8 @@
 3. what is challenge in your current project?
 4. what is web pack?
 5. what are loaders (babel_loader, css_loader) and plugins(uglify) in webpack?
+6. what is babel?
+7. how to start react? (npm start).
 
 //
 challenge

@@ -2,11 +2,19 @@
 1. tell me about your self?
 2. what current project and your responsibilities?
 3. what is challenge in your current project?
-4. 
+4. what is web pack?
+5. what are loaders (babel_loader, css_loader) and plugins(uglify) in webpack?
 
 //
 challenge
 when the pop up opwn, we click tab  the focus should not move out pop up window. as per accessibility stands it render only that popup. i fixed by using custom directive.
+
+what is web pack?
+
+((app.js)-entry) -------(Loders (eg:bablel-loader, css loader))----------(Plugin(eg.uglify ))------->(Output(eg: dist/bundle.js))
+
+Webpack: - webpack is bundler but it actually is more than that, a bundler alone would just concatenate files, but it also allows you to optimize your files and you hook in  various plugin so called loaders to also transform  your file.
+
 
  
 **8/5/19**

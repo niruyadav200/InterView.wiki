@@ -1,4 +1,15 @@
-**8/5/18**
+**19/5/19**
+1. tell me about your self?
+2. what current project and your responsibilities?
+3. what is challenge in your current project?
+4. 
+
+//
+challenge
+when the pop up opwn, we click tab  the focus should not move out pop up window. as per accessibility stands it render only that popup. i fixed by using custom directive.
+
+ 
+**8/5/19**
 **verizon**
 1. what are Es6 features?
    const, let , spread, rest, destructuring, arrow functions

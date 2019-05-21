@@ -1,3 +1,8 @@
+20/5/19
+Wells Fargo
+1. What if with out DOCTYPE.
+2. Display none and visibility hidden.
+3. 
 **19/5/19**
 1. tell me about your self?
 2. what current project and your responsibilities?

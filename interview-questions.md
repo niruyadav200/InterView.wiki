@@ -2,7 +2,15 @@
 Wells Fargo
 1. What if with out DOCTYPE.
 2. Display none and visibility hidden.
-3. 
+3. What is component?
+4. How to create custom pipe.
+5. What is template?
+
+Component controls a patch of screen called a view.
+
+Template is form of HTML that tells angular how to render the component.
+
+
 **19/5/19**
 1. tell me about your self?
 2. what current project and your responsibilities?

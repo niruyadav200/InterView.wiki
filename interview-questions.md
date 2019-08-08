@@ -1,3 +1,33 @@
+8/8/19
+Cybage
+1. (function() {
+  a = 10;
+})();
+console.log(a)
+
+2. var myString = "HELLO"; 
+ function char_count(str, letter) 
+{
+ var letter_Count = 0;
+ for (var position = 0; position < str.length; position++) 
+ {
+    if (str.charAt(position) == letter) 
+      {
+      letter_Count += 1;
+      }
+  }
+  return letter_Count;
+}
+
+console.log(char_count('w3resource.com', 'o'));
+
+3. forRoot() vs forChild()?
+ 
+
+
+
+
+
 20/5/19
 Wells Fargo
 1. What if with out DOCTYPE.

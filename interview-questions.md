@@ -22,7 +22,8 @@ console.log(a)
 console.log(char_count('w3resource.com', 'o'));
 
 3. forRoot() vs forChild()?
- 
+4. typeof null and typeod NaN
+
 
 
 

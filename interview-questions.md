@@ -23,6 +23,10 @@ console.log(char_count('w3resource.com', 'o'));
 
 3. forRoot() vs forChild()?
 4. typeof null and typeod NaN
+5. ng build --prod (it will aot build) and ng build --dev (it will run JIT).
+6. what are environment in angular? 
+
+
 
 
 

@@ -37,8 +37,10 @@ console.log(char_count('w3resource.com', 'o'));
     burgerBuilder: burgerBuilderReducer,
     order: orderReducer
    });
+   const store = createStore(rootReducer,  composeEnhancers(applyMiddleware(thunk, sagaMiddleware)));
+
   https://redux.js.org/api/createstore
-10.   
+10. where will store token in react js?
 
 
 

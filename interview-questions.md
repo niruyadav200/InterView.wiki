@@ -22,6 +22,12 @@ console.log(a)
 console.log(char_count('w3resource.com', 'o'));
 
 3. forRoot() vs forChild()?
+  @NgModule({
+   imports: [RouterModule.forRoot(ROUTES)]
+  })
+  ForRoot:- When registered at the root, the module should be used as follows.
+  ForChild: For submodules and lazy loaded submodules the module should be used as follows.
+
 4. typeof null and typeod NaN
 5. ng build --prod?
   (it will aot build) and ng build --dev (it will run JIT).

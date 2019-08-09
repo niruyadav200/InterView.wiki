@@ -23,8 +23,23 @@ console.log(char_count('w3resource.com', 'o'));
 
 3. forRoot() vs forChild()?
 4. typeof null and typeod NaN
-5. ng build --prod (it will aot build) and ng build --dev (it will run JIT).
+5. ng build --prod?
+  (it will aot build) and ng build --dev (it will run JIT).
 6. what are environment in angular? 
+
+7. what does angular json?
+
+8. what is provider in react js?
+   provider makes the redux store available to any nested component that have been wrapped the connect() function.
+9. what are parameter pass in create store?
+  createStore(reducer, preloadstate, enhancer); 
+  const rootReducer = combineReducers({
+    burgerBuilder: burgerBuilderReducer,
+    order: orderReducer
+   });
+  https://redux.js.org/api/createstore
+10.   
+
 
 
 

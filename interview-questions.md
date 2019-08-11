@@ -47,7 +47,9 @@ console.log(char_count('w3resource.com', 'o'));
 
   https://redux.js.org/api/createstore
 10. where will store token in react js?
-
+11. what diff b/w 10px vs 10VH? (px = pixel absolute length units are fixed. )
+   * Pixels (px) are relative to the viewing device
+   * Relative to 1% of the height of the viewport*
 
 
 

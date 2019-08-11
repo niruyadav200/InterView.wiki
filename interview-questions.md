@@ -53,6 +53,8 @@ console.log(char_count('w3resource.com', 'o'));
    * Pixels (px) are relative to the viewing device
    * Relative to 1% of the height of the viewport*
 
+11. what is view port?
+
 
 
 

@@ -4,6 +4,7 @@ Saipaint
 Flex box is one dimensional, flex is best for arranging elements in either a single row or single column.
 grid is two dimensional.grid is best for arranging elements in multiple rows and columns.
 2. What is box model?
+3. What is box-sizing border-box?
 
 
 

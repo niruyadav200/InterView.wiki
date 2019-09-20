@@ -1,3 +1,12 @@
+Saipaint
+
+1. Flex box vs grid?
+Flex box is one dimensional, flex is best for arranging elements in either a single row or single column.
+grid is two dimensional.grid is best for arranging elements in multiple rows and columns.
+2. What is box model?
+
+
+
 8/8/19
 Cybage
 1. (function() {

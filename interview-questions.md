@@ -5,7 +5,9 @@ Flex box is one dimensional, flex is best for arranging elements in either a sin
 grid is two dimensional.grid is best for arranging elements in multiple rows and columns.
 2. What is box model?
 3. What is box-sizing border-box?
-
+4. Shallow copy vs deep copy?
+Shallow copy that reference value to Target object.
+Deep copy: the copy and the original object will not share anything.
 
 
 8/8/19

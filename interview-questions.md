@@ -1,3 +1,13 @@
+Legato:
+21/09/19
+
+1. React reconciliation?
+2. Control vs un control components.
+3. Is Java script sync or async?
+4. Java script is single thereaded language.
+5. What is event loop?
+
+
 Saipaint
 
 1. Flex box vs grid?

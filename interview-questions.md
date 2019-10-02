@@ -9,6 +9,11 @@ Legato:
 6. what is diff call(), apply() and bind()?
    use call() or apply() when you want invoke function immediately, and modify the context.
    use bind() when you want that function to later be called with certain context, useful in events.
+7. what is overloading?
+  java script does not support overloading. if we will add function with same name different arguments, it consider last 
+  define function.
+8. what is overriding in js?
+   https://javascript.info/class-inheritance
 
 
 Saipaint

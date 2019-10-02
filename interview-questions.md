@@ -6,6 +6,9 @@ Legato:
 3. Is Java script sync or async?
 4. Java script is single thereaded language.
 5. What is event loop?
+6. what is diff call(), apply() and bind()?
+   use call() or apply() when you want invoke function immediately, and modify the context.
+   use bind() when you want that function to later be called with certain context, useful in events.
 
 
 Saipaint

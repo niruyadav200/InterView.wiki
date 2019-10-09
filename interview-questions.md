@@ -15,6 +15,9 @@ Legato:
 8. what is overriding in js?
    https://javascript.info/class-inheritance
 
+9. <script type='module' src=''>---- modern J's
+<script noModule src='' > ---- legecy js
+
 
 Saipaint
 

@@ -16,7 +16,9 @@ Legato:
    https://javascript.info/class-inheritance
 
 9. <script type='module' src=''>---- modern J's
+
 <script noModule src='' > ---- legecy js
+
 
 10. What Incremental Dom?
 11. What Call back function how to add script tag dynamically? 

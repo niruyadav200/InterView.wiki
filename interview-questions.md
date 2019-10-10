@@ -19,12 +19,20 @@ Legato:
 <script noModule src='' > ---- legecy js
 
 10. What Incremental Dom?
+11. What Call back function how to add script tag dynamically? 
+
+https://javascript.info/callbacks
+
+
+
+
 
 
 
 
 
 Saipaint
+
 
 1. Flex box vs grid?
 Flex box is one dimensional, flex is best for arranging elements in either a single row or single column.

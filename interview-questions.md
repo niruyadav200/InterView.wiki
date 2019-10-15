@@ -1,3 +1,8 @@
+1.what is clearTimeout()?
+2.what is useEffect(), useState?
+3.what is useCallback(), useRef()?
+
+
 Legato:
 21/09/19
 
@@ -19,8 +24,8 @@ Legato:
 
 <script noModule src='' > ---- legecy js
 
+10. What Incremental Dom
 
-10. What Incremental Dom?
 11. What Call back function how to add script tag dynamically? 
 
 https://javascript.info/callbacks
@@ -38,6 +43,7 @@ Saipaint
 
 1. Flex box vs grid?
 Flex box is one dimensional, flex is best for arranging elements in either a single row or single column.
+
 grid is two dimensional.grid is best for arranging elements in multiple rows and columns.
 2. What is box model?
 3. What is box-sizing border-box?

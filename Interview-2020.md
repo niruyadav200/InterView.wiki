@@ -7,8 +7,9 @@ Date 23 october 2020
 6. how diff html4 and html5?
 7. what purpose semantic elements?
 8. what is doctype?
-https://www.bitdegree.org/learn/doctype-html
-<!Doctype html>
-<!Doctype html 4.0>
+
+-https://www.bitdegree.org/learn/doctype-html
+> <!Doctype html>
+> <!Doctype html 4.0>
 
 - HTML5 semantic elements also help search engines to read the page and find the required information faster.

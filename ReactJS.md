@@ -182,16 +182,16 @@ useCallback(fn, deps);
 useMemo(fn, deps);
 **So what is the difference? useCallback** returns its function uncalled so you can call it later, while useMemo calls its function and returns the result.
 
-function foo() {
-  return 'bar';
-}
-const memoizedCallback = useCallback(foo, []);
-const memoizedResult = useMemo(foo, []);
-memoizedCallback;
-// ƒ foo() {
-//   return 'bar';
-// }
-memoizedResult; // 'bar'
-memoizedCallback(); // 'bar'
-memoizedResult(); // 🔴 TypeError
+`function foo() {`
+  `return 'bar';`
+`}`
+`const memoizedCallback = useCallback(foo, []);`
+`const memoizedResult = useMemo(foo, []);`
+`memoizedCallback;`
+`// ƒ foo() {`
+`//   return 'bar';`
+`// }`
+`memoizedResult; // 'bar'`
+`memoizedCallback(); // 'bar'`
+`memoizedResult(); // 🔴 TypeError`
 

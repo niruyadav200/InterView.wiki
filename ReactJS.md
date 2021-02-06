@@ -176,11 +176,12 @@ Components should be used when you have an existing components that you want ren
 
 Render: which takes inline finction, should only be used when you have to pass in scope variable to the component you want render.
 
-The APIs of **useCallback and useMemo **look similar. They both take in a function and an array of dependencies.
+The APIs of **useCallback and useMemo** look similar. They both take in a function and an array of dependencies.
 
 useCallback(fn, deps);
 useMemo(fn, deps);
 **So what is the difference? useCallback** returns its function uncalled so you can call it later, while useMemo calls its function and returns the result.
+
 
 `function foo() {`
   `return 'bar';`
@@ -194,4 +195,15 @@ useMemo(fn, deps);
 `memoizedResult; // 'bar'`
 `memoizedCallback(); // 'bar'`
 `memoizedResult(); // 🔴 TypeError`
+
+**Pure Component**
+
+Now the Pure Component doesn't re-render because of the props and state in it (actually we don't have any) don't change but the Component and the Functional Component re-renders whenever the parent component re-renders.
+
+You can use React.memo for functional components it's similar to Pure Component
+
+Implement shouldComponentUpdate with Component to avoid unnecessary re-renders
+
+https://dev.to/ashwin_mothilal/difference-between-pure-component-and-functional-component-51mi
+
 

@@ -165,9 +165,9 @@ Fragment let you group list of children with out adding extra nodes to the DOM.
 `}`
 
 
-ShadowDom: the shadow dom is browser technology designed primarily for scoping variable and css in web component.
+**ShadowDom**: the shadow dom is browser technology designed primarily for scoping variable and css in web component.
 
-VirtualDom: Virtual Dom is concept implemented by libraries in java script on top browser api.
+**VirtualDom**: Virtual Dom is concept implemented by libraries in java script on top browser api.
 
 Pure
 
@@ -175,4 +175,23 @@ Route rendering props:
 Components should be used when you have an existing components that you want render.
 
 Render: which takes inline finction, should only be used when you have to pass in scope variable to the component you want render.
+
+The APIs of **useCallback and useMemo **look similar. They both take in a function and an array of dependencies.
+
+useCallback(fn, deps);
+useMemo(fn, deps);
+**So what is the difference? useCallback** returns its function uncalled so you can call it later, while useMemo calls its function and returns the result.
+
+function foo() {
+  return 'bar';
+}
+const memoizedCallback = useCallback(foo, []);
+const memoizedResult = useMemo(foo, []);
+memoizedCallback;
+// ƒ foo() {
+//   return 'bar';
+// }
+memoizedResult; // 'bar'
+memoizedCallback(); // 'bar'
+memoizedResult(); // 🔴 TypeError
 

@@ -206,4 +206,12 @@ Implement shouldComponentUpdate with Component to avoid unnecessary re-renders
 
 https://dev.to/ashwin_mothilal/difference-between-pure-component-and-functional-component-51mi
 
+**export default function(){}** 
+can be used when the function doesn't have a name. There can only be one default export in a file. The alternative is a named export.
+
+**In default export** the naming of import is completely independent and we can use any name we like.
+
+then you can import that default export by omitting the curly braces:
+
+
 

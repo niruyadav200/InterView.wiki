@@ -1,3 +1,16 @@
+Date 26/02/2020
+State street
+1. what is chaining in js?
+answer:
+https://www.youtube.com/watch?v=gHTUtEZVIzE&ab_channel=SteveGriffith
+https://medium.com/backticks-tildes/understanding-method-chaining-in-javascript-647a9004bd4f
+2. add(2)(3)(5) and currying?
+answer:
+https://theanubhav.com/2019/02/03/js-currying-in-interview/
+
+
+
+
 Date 23 october 2020
 1. var a={}, b={key:'b'}, c={key:'c'}; a[b]=123; a[c]=456; console.log(a[b]);
 2. [7,"a","b",5, 0.1, "c", 0.5, 9, 1]

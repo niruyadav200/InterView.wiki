@@ -1,5 +1,5 @@
 Date 26/02/2020
-State street
+State street and capgemani
 1. what is chaining in js?
 answer:
 https://www.youtube.com/watch?v=gHTUtEZVIzE&ab_channel=SteveGriffith
@@ -11,6 +11,9 @@ https://theanubhav.com/2019/02/03/js-currying-in-interview/
 3. what redux-thunk and saga?
 https://www.youtube.com/watch?v=aNzxPSPpGeI&ab_channel=Codewithtkssharma
 https://medium.com/@shoshanarosenfield/redux-thunk-vs-redux-saga-93fe82878b2d
+
+4. var a = 1; console.log(a, a); var a; let a=10;
+
 
 
 

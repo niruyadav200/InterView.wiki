@@ -213,5 +213,10 @@ can be used when the function doesn't have a name. There can only be one default
 
 then you can import that default export by omitting the curly braces:
 
+Index and keys
+
+https://robinpokorny.medium.com/index-as-a-key-is-an-anti-pattern-e0349aece318
+
+
 
 

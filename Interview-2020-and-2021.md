@@ -1,3 +1,27 @@
+Date 15/3/2021
+Synichron
+1. what is mixin?
+A Mixin is a block of code that lets us group CSS declarations we may reuse throughout our site.
+
+To define mixin:
+
+@mixin grid($flex: true /*default argument*/) {
+    @if $flex {
+        @include flex;
+    } @else {
+        display: block;
+    }
+}
+To use a Mixin, we simply use @include followed by the name of the Mixin and a semi-colon.
+
+/*scss*/
+.row {
+    @include grid(true);
+}
+
+
+2. 
+
 Date 26/02/2020
 State street and capgemani
 1. what is chaining in js?
